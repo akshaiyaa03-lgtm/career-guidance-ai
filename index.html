@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Career Guidance System</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .hidden { display: none; }
+    .container { max-width: 800px; margin: auto; padding: 20px; }
+    .group-selection button { margin: 5px; }
+    .question { margin-bottom: 15px; }
+    .result-card { border: 1px solid #ccc; padding: 15px; margin-top: 10px; }
+    .highlight { font-weight: bold; color: green; }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h2>AI Career Guidance System</h2>
+
+  <button onclick="openSection('after10')">After 10th</button>
+  <button onclick="openSection('after12')">After 12th</button>
+  <button onclick="openSection('afterDegree')">After Degree</button>
+
+  <!-- AFTER 10TH -->
+  <div id="after10" class="hidden">
+    <h3>After 10th Assessment</h3>
+    <div id="quiz10"></div>
+  </div>
+
+  <!-- AFTER 12TH -->
+  <div id="after12" class="hidden">
+    <h3>Select Your 12th Group</h3>
+    <div class="group-selection">
+      <button onclick="load12Quiz('bio')">Bio-Maths</button>
+      <button onclick="load12Quiz('cs')">Maths-CS</button>
+      <button onclick="load12Quiz('commerce')">Commerce</button>
+      <button onclick="load12Quiz('arts')">Arts</button>
+      <button onclick="load12Quiz('pure-science')">Pure-science</button>
+    </div>
+    <div id="quiz12"></div>
+  </div>
+
+  <!-- AFTER DEGREE -->
+  <div id="afterDegree" class="hidden">
+    <h3>Select Your Degree</h3>
+    <div class="group-selection">
+      <button onclick="selectDegree('btech')">BTech</button>
+      <div id="btechBranches" style="display:none; margin-top:10px;">
+        <button onclick="loadBtechBranch('eee')">EEE/ECE</button>
+        <button onclick="loadBtechBranch('cse')">CSE-IT</button>
+        <button onclick="loadBtechBranch('aid')">AI-DS/AI-ML</button>
+        <button onclick="loadBtechBranch('mech')">MECH-CIVIL</button>
+      </div>
+      <button onclick="selectDegree('ba')">BArts</button>
+      <button onclick="selectDegree('bcom')">Bcom</button>
+    </div>
+    <div id="degreeQuiz"></div>
+  </div
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
